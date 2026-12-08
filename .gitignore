@@ -3,3 +3,4 @@ report.txt
 .idea/
 *.iml
 out/
+.DS_Store
